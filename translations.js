@@ -73,6 +73,14 @@ window.I18N = {
     "apps.kicker.ar": "Augmented Reality",
     "apps.title.retail": "Retail",
     "apps.kicker.retail": "Retail",
+    "apps.nav.artapps": "ArtApps",
+    "apps.title.artapps": "ArtApps",
+    "apps.kicker.artapps": "Art applications",
+    "apps.open": "Open the app ↗",
+    "card.astroApp.desc": "The web version of the ASTRO.LOG.IO installation turns a birth chart into music and animation. You type your date, time and city of birth; the app computes the sky of that moment (planets, houses, Ascendant, Midheaven and aspects) and a pointer travels the zodiac for two minutes. Each planet is a voice with its own timbre, tuned to an A pentatonic scale, and when the pointer passes it, it sings and its aspected planets answer as echoes. Eight layers of animation are drawn from the real audio, in binaural sound (headphones recommended). It exports audio, video and image.",
+    "card.iridiscens.desc": "Generative sonification of the human iris. A line of light is born at the pupil and makes one slow 360° turn around the eye; every fibre, crypt and ring it crosses becomes a note. Near the pupil sounds low, toward the edge sounds high, shadows switch voices off and bright areas switch them on. Four voices follow composer modes such as a Bach chorale or Pärt's tintinnabuli, while a live piano roll shows the score the eye is writing. The same eye always sounds the same, so every iris is a unique piece. You can photograph your own eye with the phone camera and export the result as video or WAV.",
+    "card.astroApp.type": "ArtApp · Astrological sonification",
+    "card.iridiscens.type": "ArtApp · Iris sonification",
 
     // ── WORKSHOPS section ─────────────────────────────────────
     "wsh.brand": "Workshops",
@@ -390,6 +398,14 @@ window.I18N = {
     "apps.kicker.ar": "Realidad Aumentada",
     "apps.title.retail": "Retail",
     "apps.kicker.retail": "Retail",
+    "apps.nav.artapps": "ArtApps",
+    "apps.title.artapps": "ArtApps",
+    "apps.kicker.artapps": "Aplicaciones artísticas",
+    "apps.open": "Abrir la app ↗",
+    "card.astroApp.desc": "Versión web de la instalación ASTRO.LOG.IO: convierte una carta natal en música y animación. Escribís tu fecha, hora y ciudad de nacimiento; la app calcula el cielo de ese instante (planetas, casas, Ascendente, Medio Cielo y aspectos) y un puntero recorre el zodíaco durante dos minutos. Cada planeta es una voz con su propio timbre, afinada en una escala pentatónica de La, y cuando el puntero pasa por él canta y los planetas aspectados le responden como eco. Ocho capas de animación se dibujan con el audio real, en sonido binaural (se recomiendan auriculares). Exporta audio, video e imagen.",
+    "card.astroApp.type": "ArtApp · Sonificación astrológica",
+    "card.iridiscens.desc": "Sonificación generativa del iris humano. Una línea de luz nace en la pupila y da un giro lento de 360° alrededor del ojo; cada fibra, cripta y anillo que cruza se vuelve una nota. Cerca de la pupila suena grave y hacia el borde agudo; las sombras apagan las voces y las zonas claras las encienden. Cuatro voces siguen modos de compositor, como un coral de Bach o el tintinnabuli de Pärt, mientras un piano roll muestra en vivo la partitura que va escribiendo el ojo. El mismo ojo siempre suena igual, así que cada iris es una pieza única. Podés fotografiar tu propio ojo con la cámara del celular y exportar el resultado en video o WAV.",
+    "card.iridiscens.type": "ArtApp · Sonificación del iris",
 
     // ── TALLERES ──────────────────────────────────────────────
     "wsh.brand": "Talleres",

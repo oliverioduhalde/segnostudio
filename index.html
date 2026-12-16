@@ -26,7 +26,7 @@
   <meta name="twitter:image" content="https://static.wixstatic.com/media/fdedb3_ee6b0b4c4ccf47b1b5b8101dd6b8943e~mv2.jpg">
   <script src="/vimeo-guard.js?v=3"></script>
   <script src="https://player.vimeo.com/api/player.js" async></script>
-  <script src="/translations.js?v=9"></script>
+  <script src="/translations.js?v=10"></script>
   <script src="/route-meta.js?v=1"></script>
   <style>
     :root {
@@ -1121,6 +1121,14 @@
     .project-row .film-card {
       margin: 0;
     }
+
+    /* ArtApps: la tarjeta abre la app en una ventana nueva (no es un video de Vimeo) */
+    .app-card { position: relative; display: block; min-height: 158px; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid rgba(220, 226, 232, 0.13); border-radius: 8px; background: #000; cursor: pointer; }
+    .app-card video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.85; transition: opacity .2s ease, transform .2s ease; pointer-events: none; }
+    .app-card:hover video { opacity: 1; transform: scale(1.018); }
+    .app-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,.7)); pointer-events: none; }
+    .project-card .app-open { justify-self: start; padding: 7px 12px; border: 1px solid currentColor; border-radius: 6px; color: inherit; font-family: var(--mono); font-size: 10px; letter-spacing: .15em; text-transform: uppercase; text-decoration: none; }
+    .project-card .app-open:hover { opacity: .7; }
 
     @media (max-width: 720px) {
       .topbar {
@@ -2401,6 +2409,7 @@
         <a href="#apps"        class="sonido-nav-link" data-view="home" data-i18n="exp.nav.home">Portfolio</a>
         <a href="#apps/ar"     class="sonido-nav-link" data-view="ar" data-i18n="apps.nav.ar">AR</a>
         <a href="#apps/retail" class="sonido-nav-link" data-view="retail" data-i18n="apps.nav.retail">Retail</a>
+        <a href="#apps/artapps" class="sonido-nav-link" data-view="artapps" data-i18n="apps.nav.artapps">ArtApps</a>
       </nav>
     </header>
     <main class="sonido-main" id="spaMainApps">
@@ -2436,6 +2445,20 @@
               <div class="film-meta"><strong>Distrito Arcos</strong><span data-i18n="card.distrito.meta_tag">Father's Day</span></div>
             </div>
           </article>
+          <article class="project-row">
+            <div class="project-card"><h3>ASTRO.LOG.IO · web app</h3><p data-i18n="card.astroApp.desc">The web version of the ASTRO.LOG.IO installation turns a birth chart into music and animation. You type your date, time and city of birth; the app computes the sky of that moment (planets, houses, Ascendant, Midheaven and aspects) and a pointer travels the zodiac for two minutes. Each planet is a voice with its own timbre, tuned to an A pentatonic scale, and when the pointer passes it, it sings and its aspected planets answer as echoes. Eight layers of animation are drawn from the real audio, in binaural sound (headphones recommended). It exports audio, video and image.</p><span data-i18n="card.astroApp.type">ArtApp · Astrological sonification</span><a class="app-open" href="https://astrologio-html.vercel.app/" target="_blank" rel="noopener" data-i18n="apps.open">Open the app ↗</a></div>
+            <a class="app-card" href="https://astrologio-html.vercel.app/" target="_blank" rel="noopener" aria-label="ASTRO.LOG.IO web app">
+              <video src="images/artapps/astrologio.mp4" poster="images/artapps/astrologio.jpg" autoplay muted loop playsinline preload="metadata"></video>
+              <div class="film-meta"><strong>ASTRO.LOG.IO</strong><span>ArtApp</span></div>
+            </a>
+          </article>
+          <article class="project-row">
+            <div class="project-card"><h3>IRIDISCENS</h3><p data-i18n="card.iridiscens.desc">Generative sonification of the human iris. A line of light is born at the pupil and makes one slow 360° turn around the eye; every fibre, crypt and ring it crosses becomes a note. Near the pupil sounds low, toward the edge sounds high, shadows switch voices off and bright areas switch them on. Four voices follow composer modes such as a Bach chorale or Pärt's tintinnabuli, while a live piano roll shows the score the eye is writing. The same eye always sounds the same, so every iris is a unique piece. You can photograph your own eye with the phone camera and export the result as video or WAV.</p><span data-i18n="card.iridiscens.type">ArtApp · Iris sonification</span><a class="app-open" href="https://iridiscens.vercel.app/" target="_blank" rel="noopener" data-i18n="apps.open">Open the app ↗</a></div>
+            <a class="app-card" href="https://iridiscens.vercel.app/" target="_blank" rel="noopener" aria-label="IRIDISCENS">
+              <video src="images/artapps/iridiscens.mp4" poster="images/artapps/iridiscens.jpg" autoplay muted loop playsinline preload="metadata"></video>
+              <div class="film-meta"><strong>IRIDISCENS</strong><span>ArtApp</span></div>
+            </a>
+          </article>
         </div>
       </div>
 
@@ -2448,6 +2471,26 @@
               <iframe title="Syngenta AR" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" src="https://player.vimeo.com/video/1187342935?h=2fc95448a3&background=1&autoplay=1&muted=1&loop=1&playsinline=1&api=1"></iframe>
               <div class="film-meta"><strong>Syngenta AR</strong><span data-i18n="card.syngentaAR.meta_tag">Augmented Reality</span></div>
             </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="sonido-view" id="sv-apps-artapps" data-kicker="Apps & web" hidden>
+        <div class="sonido-view-header"><p class="sonido-kicker" data-i18n="apps.kicker.artapps">Art applications</p><h2 class="sonido-view-title" data-i18n="apps.title.artapps">ArtApps</h2></div>
+        <div class="project-list">
+          <article class="project-row">
+            <div class="project-card"><h3>ASTRO.LOG.IO · web app</h3><p data-i18n="card.astroApp.desc">The web version of the ASTRO.LOG.IO installation turns a birth chart into music and animation. You type your date, time and city of birth; the app computes the sky of that moment (planets, houses, Ascendant, Midheaven and aspects) and a pointer travels the zodiac for two minutes. Each planet is a voice with its own timbre, tuned to an A pentatonic scale, and when the pointer passes it, it sings and its aspected planets answer as echoes. Eight layers of animation are drawn from the real audio, in binaural sound (headphones recommended). It exports audio, video and image.</p><span data-i18n="card.astroApp.type">ArtApp · Astrological sonification</span><a class="app-open" href="https://astrologio-html.vercel.app/" target="_blank" rel="noopener" data-i18n="apps.open">Open the app ↗</a></div>
+            <a class="app-card" href="https://astrologio-html.vercel.app/" target="_blank" rel="noopener" aria-label="ASTRO.LOG.IO web app">
+              <video src="images/artapps/astrologio.mp4" poster="images/artapps/astrologio.jpg" autoplay muted loop playsinline preload="metadata"></video>
+              <div class="film-meta"><strong>ASTRO.LOG.IO</strong><span>ArtApp</span></div>
+            </a>
+          </article>
+          <article class="project-row">
+            <div class="project-card"><h3>IRIDISCENS</h3><p data-i18n="card.iridiscens.desc">Generative sonification of the human iris. A line of light is born at the pupil and makes one slow 360° turn around the eye; every fibre, crypt and ring it crosses becomes a note. Near the pupil sounds low, toward the edge sounds high, shadows switch voices off and bright areas switch them on. Four voices follow composer modes such as a Bach chorale or Pärt's tintinnabuli, while a live piano roll shows the score the eye is writing. The same eye always sounds the same, so every iris is a unique piece. You can photograph your own eye with the phone camera and export the result as video or WAV.</p><span data-i18n="card.iridiscens.type">ArtApp · Iris sonification</span><a class="app-open" href="https://iridiscens.vercel.app/" target="_blank" rel="noopener" data-i18n="apps.open">Open the app ↗</a></div>
+            <a class="app-card" href="https://iridiscens.vercel.app/" target="_blank" rel="noopener" aria-label="IRIDISCENS">
+              <video src="images/artapps/iridiscens.mp4" poster="images/artapps/iridiscens.jpg" autoplay muted loop playsinline preload="metadata"></video>
+              <div class="film-meta"><strong>IRIDISCENS</strong><span>ArtApp</span></div>
+            </a>
           </article>
         </div>
       </div>
